@@ -4,7 +4,7 @@ from datetime import timedelta
 from streamlit_calendar import calendar  # pip install streamlit-calendar
 
 st.set_page_config(page_title="Calendar Generator", layout="wide")
-st.title("ILT + SDL Calendar Generator (Weekly Days + End Date + Stable Calendar UI)")
+st.title("ILT + SDL Calendar Generator")
 
 # --------------------------
 # Helpers
@@ -236,4 +236,5 @@ if final_df is not None and not final_df.empty:
             mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
         )
 else:
+
     st.info("Click **Generate Timetable** to create the table + calendar view.")
